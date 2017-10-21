@@ -2,4 +2,4 @@
 
 ## Getting Started
 [Installation](Installation)  
-[Creating a blank window](Creating-a-blank-window)
+[Game Objects](Introduction-to-game-objects)
