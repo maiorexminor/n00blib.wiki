@@ -2,4 +2,4 @@
 
 ## Getting Started
 [Installation](Installation)  
-[Game Objects](Introduction-to-game-objects)
+[Introduction to Game Objects](Introduction-to-game-objects)
