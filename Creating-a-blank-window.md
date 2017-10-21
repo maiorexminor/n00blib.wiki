@@ -1,4 +1,3 @@
-## Creating a blank window
 Now that we installed n00blib, let's test it out by creating a blank game window. To do so, you need to first create a main class.
 
 	public class MyGame {
