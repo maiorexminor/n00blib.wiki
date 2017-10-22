@@ -1,5 +1,3 @@
 <script>
-     <!--
-     window.location="http://www.pa.msu.edu/services/";
-     // -->
+window.location="https://maiorexminor.github.io/n00blib/";
  </script>
